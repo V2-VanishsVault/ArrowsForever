@@ -54,7 +54,7 @@ With [Zygor Guides](https://zygorguides.com/) installed, Arrows Forever adds an 
 - Zygor's icons for other states (stairs, boats, flight paths, waiting) still show, borrowed from Zygor's Starlight skin.
 - Zygor's red-to-green arrow colors and its "metal" shine aren't used, so the arrow keeps the color you picked.
 
-This was built against Zygor Guides Viewer Forever 1.6. The retail and Classic builds of Zygor use the same arrow skin system as far as is known, but they haven't been checked. If a Zygor build doesn't match, the skin simply doesn't appear and nothing else is affected. Zygor's own files are never changed.
+This was checked against Zygor Guides Viewer for retail (9.6), MoP Classic (8.1) and Forever (1.6), whose arrow code is identical. If a later Zygor build changes it, the skin simply doesn't appear and nothing else is affected. Zygor's own files are never changed.
 
 Zygor doesn't change the player's minimap or world map arrow, so Arrows Forever's own minimap and world map arrows work alongside it.
 

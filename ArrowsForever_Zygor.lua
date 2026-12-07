@@ -8,9 +8,12 @@
 -- Zygor's skins draw the arrow from a sprite sheet of pre-turned frames;
 -- this skin uses one Arrows Forever texture and turns it instead.
 --
--- Written against Zygor Guides Viewer Forever 1.6. Every Zygor name used
--- here is checked first, so if another Zygor build differs this file does
--- nothing instead of breaking Zygor. Zygor's own files are never changed.
+-- Checked against Zygor Guides Viewer retail 9.6 (ZygorGuidesViewer),
+-- MoP Classic 8.1 (ZygorGuidesViewerClassicTBC) and Forever 1.6
+-- (ZygorGuidesViewerForever): their Pointer.lua and Arrows\ code are the
+-- same. Every Zygor name used here is checked first, so if a later Zygor
+-- build differs this file does nothing instead of breaking Zygor. Zygor's
+-- own files are never changed.
 
 local _, ns = ...
 

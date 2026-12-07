@@ -4,7 +4,7 @@
 ## Notes: Restyle the minimap and world map arrows, and the TomTom and Zygor waypoint arrows. For World of Warcraft retail, Forever, and Classic.
 ## IconTexture: Interface\AddOns\ArrowsForever\arrows\classic\orb\silver\arrow40
 ## Category: Map
-## OptionalDeps: EllesmereUI, TomTom, ZygorGuidesViewer, ZygorGuidesViewerClassic, ZygorGuidesViewerForever
+## OptionalDeps: EllesmereUI, TomTom, ZygorGuidesViewer, ZygorGuidesViewerClassicTBC, ZygorGuidesViewerForever
 
 ## Author: Vanish
 ## Version: 2.0.0
