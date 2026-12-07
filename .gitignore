@@ -40,3 +40,6 @@ luac.out
 *.hex
 
 .DS_Store
+
+# Other addons, copied in for reference only. Never commit.
+reference/
