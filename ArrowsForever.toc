@@ -1,0 +1,21 @@
+## Interface: 120107, 16001, 50504, 11509
+
+## Title: |cFF0099FFArrows|r |cffFFFFFFForever|r
+## Notes: Restyle the minimap and world map arrows, and the TomTom and Zygor waypoint arrows. For World of Warcraft retail, Forever, and Classic.
+## IconTexture: Interface\AddOns\ArrowsForever\arrows\classic\orb\silver\arrow40
+## Category: Map
+## OptionalDeps: EllesmereUI, TomTom, ZygorGuidesViewer, ZygorGuidesViewerClassic, ZygorGuidesViewerForever
+
+## Author: Vanish
+## Version: 2.0.0
+
+## SavedVariables: ArrowsForeverDB
+## DefaultState: enabled
+
+## X-Website: https://github.com/amazingvanish/dreamarrowsclassic
+## X-eMail: chris.vancleve@dscape-llc.com
+## X-Category: Map
+
+ArrowsForever.lua
+ArrowsForever_TomTom.lua
+ArrowsForever_Zygor.lua
