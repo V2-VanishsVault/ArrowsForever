@@ -12,7 +12,7 @@
 ## SavedVariables: ArrowsForeverDB
 ## DefaultState: enabled
 
-## X-Website: https://github.com/amazingvanish/dreamarrowsclassic
+## X-Website: https://github.com/V2-VanishsVault/ArrowsForever
 ## X-eMail: chris.vancleve@dscape-llc.com
 ## X-Category: Map
 
